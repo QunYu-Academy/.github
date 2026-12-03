@@ -58,7 +58,7 @@ Skills 可以理解为给 AI 的“工作说明书”，把一项任务的步骤
 你也可以告诉我们：你做什么产品、想找什么客户、目前卡在哪一步。添加后可咨询学院详情，也可按官网说明领取 AI 建站资料包。
 
 <p align="center">
-  <img src="https://qunyuai.com/media/wechat-residualval.jpg" alt="群鱼学院微信 ResidualVal 好友二维码，添加时请备注 AI SEO" width="220" />
+  <img src="https://raw.githubusercontent.com/QunYu-Academy/.github/main/profile/assets/wechat-hanmin.jpg" alt="清华韩敏微信好友二维码，添加时请备注 AI SEO" width="220" />
 </p>
 
 <p align="center">手机浏览时，可保存二维码，在微信扫一扫中从相册选择。</p>
